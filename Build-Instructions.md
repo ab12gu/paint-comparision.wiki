@@ -10,4 +10,4 @@ Clone Locally
 
 via Terminal: Go to repo-folder
 
-run: python3 main.py
+run: `python3 main.py`
