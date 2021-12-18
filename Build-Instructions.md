@@ -8,6 +8,8 @@ DNS: https://en.wikipedia.org/wiki/Domain_Name_System
 
 Clone Locally
 
-via Terminal: Go to repo-folder
+Via Terminal: Go to repo-folder
 
-run: `python3 main.py`
+Run: `python3 main.py`
+
+Build contents location: `./docs`
