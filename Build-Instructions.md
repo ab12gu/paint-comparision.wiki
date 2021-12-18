@@ -7,5 +7,7 @@ DNS: https://en.wikipedia.org/wiki/Domain_Name_System
 ## How to run website:
 
 Clone Locally
+
 via Terminal: Go to repo-folder
+
 run: python3 main.py
