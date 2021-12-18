@@ -10,6 +10,6 @@ Clone Locally
 
 Via Terminal: Go to repo-folder
 
-Run: `python3 main.py`
+Run: `python3 freezer.py`
 
 Build contents location: `./docs`
