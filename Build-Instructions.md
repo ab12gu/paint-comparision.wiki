@@ -10,6 +10,9 @@ Clone Locally
 
 Via Terminal: Go to repo-folder
 
+Download local packages via: Poetry
+
 Run: `python3 freezer.py`
 
 Build contents location: `./docs`
+
