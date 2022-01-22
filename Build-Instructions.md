@@ -11,6 +11,7 @@ Clone Locally
 Via Terminal: Go to repo-folder
 
 Download local packages via: [Poetry](https://python-poetry.org/)
+
 Build dependencies located: `pyproject.toml`
 
 
