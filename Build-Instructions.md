@@ -1,5 +1,3 @@
-
-***
 Flask (Web Framework): 
 https://en.wikipedia.org/wiki/Flask_(web_framework)
 
@@ -20,6 +18,3 @@ Build dependencies located: `pyproject.toml`
 Run: `python3 freezer.py`
 
 Build contents location: `./docs`
-
-
-***
