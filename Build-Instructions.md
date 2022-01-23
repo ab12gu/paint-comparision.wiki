@@ -15,6 +15,7 @@ Download local packages via: [Poetry](https://python-poetry.org/)
 * Build dependencies located: `pyproject.toml`
 * Install dependencies via: `poetry install`
 * Get latest versions of the dependencies and to update the poetry.lock file: `poetry update`
+* Add a dependency: `poetry add pendulum@^2.0.5`
 
 
 Run: `python3 freezer.py`
