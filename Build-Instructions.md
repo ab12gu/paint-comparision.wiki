@@ -1,24 +1,15 @@
 Flask (Web Framework): 
-https://en.wikipedia.org/wiki/Flask_(web_framework)
-
-DNS: https://en.wikipedia.org/wiki/Domain_Name_System
+[Wiki](https://en.wikipedia.org/wiki/Flask_(web_framework))
 
 
-## How to run website:
-
-Open Terminal
-
-Clone Locally: `git clone https://github.com/ab12gu/paint-comparision`
-
-Install Homebrew. 
-
-Install Poetry: `brew install poetry`
-
-Run venv: `poetry shell`
-
-Install dependencies `poetry install`
-
-Run: `python3 freezer.py`
+How to run website:
+* Open Terminal
+* Clone Locally: `git clone https://github.com/ab12gu/paint-comparision`
+* Install Homebrew. 
+* Install Poetry: `brew install poetry`
+* Run venv: `poetry shell`
+* Install dependencies `poetry install`
+* Run: `python3 freezer.py`
 
 NOTE: Build contents location: `./docs`
 
