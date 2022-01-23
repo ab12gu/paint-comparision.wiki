@@ -13,7 +13,7 @@ Via Terminal: Go to repo-folder
 Download local packages via: [Poetry](https://python-poetry.org/)
 
 * Build dependencies located: `pyproject.toml`
-* `poetry install`
+* Install dependencies via: `poetry install`
 
 
 Run: `python3 freezer.py`
