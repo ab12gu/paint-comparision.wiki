@@ -6,11 +6,24 @@ DNS: https://en.wikipedia.org/wiki/Domain_Name_System
 
 ## How to run website:
 
-Clone Locally
+Open Terminal
 
-Via Terminal: Go to repo-folder
+Clone Locally: `git clone https://github.com/ab12gu/paint-comparision`
 
-Download local packages via: [Poetry](https://python-poetry.org/)
+Install Homebrew. 
+
+Install Poetry: `brew install poetry`
+
+Run venv: `poetry shell`
+
+Install dependencies `poetry install`
+
+Run: `python3 freezer.py`
+
+NOTE: Build contents location: `./docs`
+
+
+[Poetry](https://python-poetry.org/) cheat sheet
 
 * Build dependencies located: `pyproject.toml`
 * Install dependencies via: `poetry install`
@@ -20,6 +33,3 @@ Download local packages via: [Poetry](https://python-poetry.org/)
 * Cheatsheet: [github-hyperlink](https://gist.github.com/CarlosDomingues/b88df15749af23a463148bd2c2b9b3fb)
 
 
-Run: `python3 freezer.py`
-
-Build contents location: `./docs`
