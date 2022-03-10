@@ -17,7 +17,7 @@ How to run website:
 * Install Poetry: `brew install poetry`
 * Run venv: `poetry shell`
 * Install dependencies `poetry install`
-* Run: `python3 freezer.py`
+* Run: `python3 run.py`
 
 NOTE: Build contents location: `./docs`
 
