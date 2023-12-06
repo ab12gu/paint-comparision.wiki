@@ -12,7 +12,7 @@ How to run website:
 * Run: `python3 freezer.py`
 
 NOTE: Build contents location: `./docs`
-
+* Open `index.html`in browser
 
 [Poetry](https://python-poetry.org/) cheat sheet
 
@@ -22,5 +22,6 @@ NOTE: Build contents location: `./docs`
 * Add a dependency: `poetry add pendulum@^2.0.5`
 * Run a venv: `poetry shell`
 * Cheatsheet: [github-hyperlink](https://gist.github.com/CarlosDomingues/b88df15749af23a463148bd2c2b9b3fb)
+
 
 
